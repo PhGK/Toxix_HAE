@@ -2,3 +2,4 @@
 /results/*
 /__pycache__/*
 bilrp_venv
+.DS_Store
